@@ -5,21 +5,30 @@ function Experience() {
       role: "Senior Software Engineer",
       period: "Dec 2025 – Aug 2026",
       project: "Vue.ai Platform",
-      current: true,
+      current: false,
+
       description:
-        "Working on frontend development for an AI-powered retail platform focused on product discovery, personalization and visual merchandising.",
+        "Contributed to frontend development for an AI-powered retail platform focused on product discovery, personalization and visual merchandising.",
+
       responsibilities: [
-        "Develop responsive and reusable UI components using React.js, JavaScript and modern frontend practices.",
-        "Manage application state using Redux and integrate REST APIs for frontend functionality.",
-        "Implement code splitting and lazy loading to improve application performance and loading experience.",
-        "Build reusable component architecture and optimize frontend performance.",
-        "Work on security improvements for third-party CSS and JavaScript libraries.",
-        "Participate in sprint planning, code reviews and production deployments using Agile/Scrum practices.",
+        "Developed responsive, reusable and maintainable UI components using React.js, JavaScript and modern frontend practices.",
+
+        "Implemented Redux-based state management and integrated REST APIs to support application functionality.",
+
+        "Implemented code splitting and lazy loading to improve application performance and loading efficiency.",
+
+        "Contributed to reusable component architecture and frontend performance optimization.",
+
+        "Implemented Subresource Integrity (SRI) for third-party CSS and JavaScript resources to enhance application security.",
+
+        "Participated in sprint planning, code reviews and production deployments following Agile/Scrum practices.",
       ],
+
       technologies: [
         "React.js",
-        "Redux",
         "JavaScript",
+        "Redux",
+        "React Router",
         "HTML5",
         "CSS3",
         "Bootstrap",

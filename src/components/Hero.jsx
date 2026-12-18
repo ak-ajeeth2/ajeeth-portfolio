@@ -91,7 +91,7 @@ function Hero() {
 
           <div className="hero-profile-ring">
             <img
-              src={`${import.meta.env.BASE_URL}ajeeth_Noborder.png`}
+              src={`${import.meta.env.BASE_URL}ajeeth-profile.webp`}
               alt="Ajeeth Kumar S - React.js Frontend Developer"
               className="hero-profile-image"
             />
