@@ -56,7 +56,7 @@
 html {
   scroll-behavior: smooth;
 
-  scroll-padding-top: 80px;
+  scroll-padding-top: 72px;
 }
 
 
@@ -239,13 +239,14 @@ ol {
 @media (max-width: 768px) {
 
   html {
-    scroll-padding-top: 70px;
+    scroll-padding-top: 64px;
   }
 
   .container {
     width: min(100% - 32px, 1160px);
   }
 }
+
 
 
 /* =========================================================

@@ -1,5 +1,115 @@
+
+import {
+  FaGithub,
+  FaExternalLinkAlt,
+  FaLock,
+} from "react-icons/fa";
+
+function ProjectCard({ project }) {
+  return (
+    <article className="project-card">
+      {/* Header */}
+      <div className="project-card-header">
+        <span className="project-category">
+          {project.category}
+        </span>
+
+        {project.scale && (
+          <span className="project-scale">
+            {project.scale}
+          </span>
+        )}
+      </div>
+
+      {/* Project Title */}
+      <h3>{project.title}</h3>
+
+      <p className="project-company">
+        {project.company}
+      </p>
+
+      {/* Description */}
+      <p className="project-description">
+        {project.description}
+      </p>
+
+      {/* Contributions */}
+      <div className="project-contributions">
+        <h4>
+          {project.isPersonal
+            ? "Key Features"
+            : "Key Contributions"}
+        </h4>
+
+        <ul>
+          {project.contributions.map((contribution) => (
+            <li key={contribution}>
+              <span className="project-check">✓</span>
+              <span>{contribution}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      {/* Technologies */}
+      <div className="project-technologies">
+        <h4>Technologies</h4>
+
+        <div className="project-tech-list">
+          {project.technologies.map((technology) => (
+            <span
+              key={technology}
+              className="project-tech"
+            >
+              {technology}
+            </span>
+          ))}
+        </div>
+      </div>
+
+      {/* Project Footer */}
+      {project.isPersonal ? (
+        <div className="project-actions">
+          {project.github && (
+            <a
+              href={project.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="project-link"
+            >
+              <FaGithub aria-hidden="true" />
+              GitHub
+            </a>
+          )}
+
+          {project.demo && (
+            <a
+              href={project.demo}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="project-link project-link-primary"
+            >
+              Live Demo
+              <FaExternalLinkAlt aria-hidden="true" />
+            </a>
+          )}
+        </div>
+      ) : (
+        <div className="project-private">
+          <span>Professional Project</span>
+
+          <span className="project-private-status">
+            <FaLock aria-hidden="true" />
+            Source code is private
+          </span>
+        </div>
+      )}
+    </article>
+  );
+}
+
 function Projects() {
-  const projects = [
+  const professionalProjects = [
     {
       title: "Vue.ai Platform",
       category: "Professional Project",
@@ -10,7 +120,7 @@ function Projects() {
         "Developed responsive and reusable React.js components.",
         "Implemented Redux-based state management and REST API integrations.",
         "Worked on code splitting, lazy loading and frontend performance optimization.",
-        "Contributed to security improvements for third-party CSS and JavaScript libraries.",
+        "Implemented Subresource Integrity (SRI) for third-party CSS and JavaScript resources.",
       ],
       technologies: [
         "React.js",
@@ -51,10 +161,63 @@ function Projects() {
     },
   ];
 
+  const personalProjects = [
+    {
+      title: "Employee Task Management",
+      category: "Personal Project",
+      company: "MERN Stack Application",
+      isPersonal: true,
+      description:
+        "A full-stack task management application designed to manage employee tasks, track progress and provide role-based access.",
+      contributions: [
+        "Implemented JWT-based user authentication.",
+        "Created protected routes and role-based access.",
+        "Developed task creation, updating and deletion functionality.",
+        "Integrated REST APIs and dashboard metrics.",
+      ],
+      technologies: [
+        "React.js",
+        "JavaScript",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "JWT",
+        "REST APIs",
+      ],
+      github: null,
+      demo: null,
+    },
+    {
+      title: "Personal Developer Portfolio",
+      category: "Personal Project",
+      company: "Frontend Application",
+      isPersonal: true,
+      description:
+        "A responsive professional portfolio showcasing my frontend development experience, technical skills, projects and achievements.",
+      contributions: [
+        "Developed reusable React.js components.",
+        "Implemented responsive layouts for desktop and mobile.",
+        "Built smooth scrolling and active section navigation.",
+        "Deployed the application using GitHub Pages.",
+      ],
+      technologies: [
+        "React.js",
+        "JavaScript",
+        "HTML5",
+        "CSS3",
+        "Vite",
+        "React Icons",
+        "GitHub Actions",
+      ],
+      github: "https://github.com/ak-ajeeth2/ajeeth-portfolio",
+      demo: "https://ak-ajeeth2.github.io/ajeeth-portfolio/",
+    },
+  ];
+
   return (
     <section id="projects" className="section projects-section">
       <div className="container">
-        {/* Section Heading */}
+        {/* Professional Projects Heading */}
         <div className="section-heading">
           <p className="section-label">PROJECTS</p>
 
@@ -67,74 +230,36 @@ function Projects() {
           </p>
         </div>
 
-        {/* Projects */}
+        {/* Professional Projects */}
         <div className="projects-grid">
-          {projects.map((project) => (
-            <article className="project-card" key={project.title}>
-              {/* Header */}
-              <div className="project-card-header">
-                <span className="project-category">
-                  {project.category}
-                </span>
-
-                {project.scale && (
-                  <span className="project-scale">
-                    {project.scale}
-                  </span>
-                )}
+          {professionalProjects.map((project) => (
+            <ProjectCard
+              key={project.title}
+              project={project}
+            />
+          ))}
               </div>
 
-              {/* Project Title */}
-              <h3>{project.title}</h3>
+        {/* Personal Projects */}
+        <div className="personal-projects">
+          <div className="personal-projects-heading">
+            <h3>Personal Projects</h3>
 
-              <p className="project-company">
-                {project.company}
-              </p>
-
-              {/* Description */}
-              <p className="project-description">
-                {project.description}
-              </p>
-
-              {/* Contributions */}
-              <div className="project-contributions">
-                <h4>Key Contributions</h4>
-
-                <ul>
-                  {project.contributions.map((contribution) => (
-                    <li key={contribution}>
-                      <span className="project-check">✓</span>
-
-                      <span>{contribution}</span>
-                    </li>
-                  ))}
-                </ul>
+            <p>
+              Independent projects demonstrating my practical development
+              skills and knowledge of modern web technologies.
+            </p>
               </div>
 
-              {/* Technologies */}
-              <div className="project-technologies">
-                <h4>Technologies</h4>
-
-                <div className="project-tech-list">
-                  {project.technologies.map((technology) => (
-                    <span
-                      key={technology}
-                      className="project-tech"
-                    >
-                      {technology}
-                    </span>
+          <div className="projects-grid">
+            {personalProjects.map((project) => (
+              <ProjectCard
+                key={project.title}
+                project={project}
+              />
                   ))}
                 </div>
               </div>
-
-              {/* Private Source Notice */}
-              <div className="project-private">
-                <span>Professional Project</span>
-                <span>Source code is private</span>
-              </div>
-            </article>
-          ))}
-        </div>
       </div>
     </section>
   );

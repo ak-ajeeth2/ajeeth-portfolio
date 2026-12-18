@@ -1,53 +1,98 @@
+
+import {
+  FaCode,
+  FaLayerGroup,
+  FaPlug,
+  FaBug,
+  FaRocket,
+  FaTools,
+} from "react-icons/fa";
+
 function Skills() {
   const skillGroups = [
     {
       title: "Frontend Development",
-      description: "Core technologies I use for building modern web interfaces.",
+      icon: FaCode,
+      description:
+        "Core technologies for building modern and responsive web applications.",
       skills: [
         "React.js",
-        "JavaScript",
+        "JavaScript (ES6+)",
         "TypeScript",
         "HTML5",
         "CSS3",
         "Bootstrap",
         "React Hooks",
         "React Router",
-        "Redux",
-        "Redux Forms",
+        "Responsive Design",
       ],
     },
     {
-      title: "API & Development Tools",
-      description: "Tools and technologies used throughout the development lifecycle.",
+      title: "State Management",
+      icon: FaLayerGroup,
+      description:
+        "Predictable state management and scalable frontend architecture.",
+      skills: [
+        "Redux",
+        "Redux Toolkit",
+        "Redux Forms",
+        "Context API",
+      ],
+    },
+    {
+      title: "API & Integration",
+      icon: FaPlug,
+      description:
+        "Integrating backend services and third-party APIs into web applications.",
       skills: [
         "REST APIs",
-        "Git",
-        "GitHub",
-        "GitLab",
+        "Google Maps API",
+        "Firebase Cloud Messaging",
         "Postman",
-        "Docker",
-        "VS Code",
+      ],
+    },
+    {
+      title: "Testing & Debugging",
+      icon: FaBug,
+      description:
+        "Ensuring application reliability, functionality and compatibility.",
+      skills: [
+        "Jest",
+        "React Testing Library",
         "Browser DevTools",
+        "Cross-Browser Compatibility",
       ],
     },
     {
       title: "Build & Performance",
-      description: "Techniques and tools for efficient, optimized applications.",
+      icon: FaRocket,
+      description:
+        "Build tools and techniques for optimized frontend applications.",
       skills: [
+        "Vite",
         "Webpack",
         "Babel",
         "Gulp",
         "Code Splitting",
         "Lazy Loading",
+        "Memoization",
         "Performance Optimization",
-        "Responsive Design",
-        "Cross-Browser Compatibility",
       ],
     },
     {
-      title: "Engineering Practices",
-      description: "Development practices I follow for maintainable applications.",
+      title: "Tools & Engineering Practices",
+      icon: FaTools,
+      description:
+        "Development tools and practices for scalable and maintainable applications.",
       skills: [
+        "Git",
+        "GitHub",
+        "GitLab",
+        "Docker",
+        "VS Code",
+        "Jira",
+        "Agile / Scrum",
+        "Code Reviews",
         "Reusable Components",
         "Component-Based Architecture",
         "Agile / Scrum",
@@ -98,11 +143,14 @@ function Skills() {
 
         {/* Skill Groups */}
         <div className="skills-grid">
-          {skillGroups.map((group) => (
+          {skillGroups.map((group) => {
+            const Icon = group.icon;
+
+            return (
             <article className="skill-card" key={group.title}>
               <div className="skill-card-header">
                 <div className="skill-card-number">
-                  {String(skillGroups.indexOf(group) + 1).padStart(2, "0")}
+                    <Icon aria-hidden="true" />
                 </div>
 
                 <h3>{group.title}</h3>
@@ -120,7 +168,8 @@ function Skills() {
                 ))}
               </div>
             </article>
-          ))}
+            );
+          })}
         </div>
       </div>
     </section>

@@ -3,7 +3,7 @@ function Experience() {
     {
       company: "Mobius Knowledge Services Pvt. Ltd.",
       role: "Senior Software Engineer",
-      period: "Dec 2025 – Present",
+      period: "Dec 2025 – Aug 2026",
       project: "Vue.ai Platform",
       current: true,
       description:

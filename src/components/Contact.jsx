@@ -1,3 +1,15 @@
+
+import {
+  FaPhoneAlt,
+  FaEnvelope,
+  FaLinkedin,
+  FaGithub,
+  FaArrowRight,
+  FaExternalLinkAlt,
+  FaCheckCircle,
+  FaMapMarkerAlt,
+} from "react-icons/fa";
+
 function Contact() {
   return (
     <section id="contact" className="section contact-section">
@@ -9,9 +21,8 @@ function Contact() {
           <h2>Let's connect</h2>
 
           <p>
-            I'm open to React.js and frontend development opportunities.
-            Feel free to reach out to discuss a role, collaboration or
-            professional opportunity.
+            Open to React.js and frontend development opportunities,
+            professional collaborations and new challenges.
           </p>
         </div>
 
@@ -33,23 +44,27 @@ function Contact() {
             </div>
 
             <p className="contact-intro">
-              I'm currently open to React.js / Frontend Developer
-              opportunities and professional collaborations. The best way to
-              reach me is through email or LinkedIn.
+              I'm actively looking for React.js and Senior Frontend
+              Developer opportunities. Feel free to contact me to
+              discuss suitable roles or professional collaborations.
             </p>
 
             {/* Contact Links */}
             <div className="contact-links">
               {/* Phone */}
               <a href="tel:+917200695913" className="contact-link">
-                <span className="contact-icon">☎</span>
+                <span className="contact-icon">
+                  <FaPhoneAlt aria-hidden="true" />
+                </span>
 
                 <span className="contact-link-content">
                   <strong>Phone</strong>
                   <small>+91 72006 95913</small>
                 </span>
 
-                <span className="contact-arrow">→</span>
+                <span className="contact-arrow">
+                  <FaArrowRight aria-hidden="true" />
+                </span>
               </a>
 
               {/* Email */}
@@ -57,14 +72,18 @@ function Contact() {
                 href="mailto:ajeethkumar15ee002@gmail.com"
                 className="contact-link"
               >
-                <span className="contact-icon">@</span>
+                <span className="contact-icon">
+                  <FaEnvelope aria-hidden="true" />
+                </span>
 
                 <span className="contact-link-content">
                   <strong>Email</strong>
                   <small>ajeethkumar15ee002@gmail.com</small>
                 </span>
 
-                <span className="contact-arrow">→</span>
+                <span className="contact-arrow">
+                  <FaArrowRight aria-hidden="true" />
+                </span>
               </a>
 
               {/* LinkedIn */}
@@ -74,14 +93,18 @@ function Contact() {
                 rel="noopener noreferrer"
                 className="contact-link"
               >
-                <span className="contact-icon">IN</span>
+                <span className="contact-icon">
+                  <FaLinkedin aria-hidden="true" />
+                </span>
 
                 <span className="contact-link-content">
                   <strong>LinkedIn</strong>
                   <small>Connect with me on LinkedIn</small>
                 </span>
 
-                <span className="contact-arrow">↗</span>
+                <span className="contact-arrow">
+                  <FaExternalLinkAlt aria-hidden="true" />
+                </span>
               </a>
 
               {/* GitHub */}
@@ -91,26 +114,47 @@ function Contact() {
                 rel="noopener noreferrer"
                 className="contact-link"
               >
-                <span className="contact-icon">GH</span>
+                <span className="contact-icon">
+                  <FaGithub aria-hidden="true" />
+                </span>
 
                 <span className="contact-link-content">
                   <strong>GitHub</strong>
                   <small>View my GitHub profile</small>
                 </span>
 
-                <span className="contact-arrow">↗</span>
+                <span className="contact-arrow">
+                  <FaExternalLinkAlt aria-hidden="true" />
+                </span>
               </a>
             </div>
 
             {/* Availability */}
             <div className="contact-availability">
-              <div className="availability-icon">✓</div>
+              <div className="availability-icon">
+                <FaCheckCircle aria-hidden="true" />
+              </div>
 
               <div>
-                <strong>Available for frontend opportunities</strong>
+                <strong>Immediate Joiner</strong>
 
                 <span>
-                  React.js • JavaScript • TypeScript • Redux
+                  Available for React.js and Senior Frontend Developer roles
+                </span>
+              </div>
+            </div>
+
+            {/* Preferred Locations */}
+            <div className="contact-location">
+              <div className="contact-location-icon">
+                <FaMapMarkerAlt aria-hidden="true" />
+              </div>
+
+              <div className="contact-location-info">
+                <strong>Preferred Locations</strong>
+
+                <span>
+                  Chennai · Coimbatore · Bangalore · Remote
                 </span>
               </div>
             </div>

@@ -1,3 +1,6 @@
+
+import { FaGraduationCap, FaCalendarAlt } from "react-icons/fa";
+
 function About() {
   const highlights = [
     {
@@ -110,6 +113,33 @@ function About() {
             ))}
           </div>
         </div>
+
+        {/* Education */}
+        <div className="education-card">
+          <div className="education-icon">
+            <FaGraduationCap aria-hidden="true" />
+          </div>
+
+          <div className="education-content">
+            <span className="education-label">Education</span>
+
+            <h3>Bachelor of Engineering (B.E.)</h3>
+
+            <p className="education-degree">
+              Electrical and Electronics Engineering
+            </p>
+
+            <p className="education-college">
+              Muthayammal Engineering College
+            </p>
+          </div>
+
+          <div className="education-duration">
+            <FaCalendarAlt aria-hidden="true" />
+            <span>2015 – 2019</span>
+          </div>
+        </div>
+
       </div>
     </section>
   );

@@ -1,3 +1,10 @@
+import {
+  FaGithub,
+  FaLinkedin,
+  FaEnvelope,
+  FaMapMarkerAlt,
+} from "react-icons/fa";
+
 function Hero() {
   return (
     <section id="home" className="hero">
@@ -17,11 +24,26 @@ function Hero() {
           </p>
 
           <p className="hero-description">
-            I build responsive, scalable and high-performance web applications
-            using React.js, JavaScript, TypeScript, Redux and modern frontend
-            technologies.
+            I specialize in building scalable, responsive and
+            high-performance web applications using React.js,
+            JavaScript, TypeScript and Redux, with experience
+            in frontend architecture, REST API integration and
+            performance optimization.
           </p>
 
+          {/* Availability and Location */}
+          <div className="hero-availability">
+            <span className="hero-availability-status">
+              Immediate Joiner
+            </span>
+
+            <span className="hero-locations">
+              <FaMapMarkerAlt aria-hidden="true" />
+              Chennai · Coimbatore · Bangalore · Remote
+            </span>
+          </div>
+
+          {/* Buttons */}
           <div className="hero-buttons">
             <a href="#projects" className="btn btn-primary">
               View My Projects →
@@ -30,20 +52,21 @@ function Hero() {
             <a
               href={`${import.meta.env.BASE_URL}Ajeethkumar_ReactJS.pdf`}
               className="btn btn-secondary"
-              target="_blank"
-              rel="noopener noreferrer"
+              download
             >
               Download Resume ↓
             </a>
           </div>
 
+          {/* Social Links */}
           <div className="hero-socials">
             <a
               href="https://github.com/ak-ajeeth2"
               target="_blank"
               rel="noopener noreferrer"
             >
-              GH&nbsp; GitHub
+              <FaGithub aria-hidden="true" />
+              GitHub
             </a>
 
             <a
@@ -51,11 +74,13 @@ function Hero() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              IN&nbsp; LinkedIn
+              <FaLinkedin aria-hidden="true" />
+              LinkedIn
             </a>
 
             <a href="mailto:ajeethkumar15ee002@gmail.com">
-              @&nbsp; Email
+              <FaEnvelope aria-hidden="true" />
+              Email
             </a>
           </div>
         </div>
